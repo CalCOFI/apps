@@ -192,7 +192,7 @@ function(input, output, session) {
   # map output ----
   output$map_results <- renderLeaflet({
     leaflet() |>
-      addProviderTiles(providers$CartoDB.Positron) |>
+      addProviderTiles(providers$Esri.WorldGrayCanvas) |>
       setView(lng = -120, lat = 33, zoom = 6)
   })
 
